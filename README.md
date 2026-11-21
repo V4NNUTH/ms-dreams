@@ -78,7 +78,7 @@ results/
 ## Reproducing the results
 
 ```bash
-git clone https://github.com/<your-username>/ms-dreams.git
+git clone https://github.com/V4NNUTH/ms-dreams.git
 cd ms-dreams
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
