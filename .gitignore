@@ -1,0 +1,12 @@
+# data (downloaded by notebooks/dataset_preparation.ipynb)
+data/*/
+
+# large or temporary results: embeddings, HD bandwidth cache, checkpoints
+results/**/*.npy
+results/*/cache/
+results/*/checkpoints/
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+venv/

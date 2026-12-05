@@ -1,0 +1,10 @@
+numpy
+scipy
+scikit-learn
+numba
+torch            # Apple GPU (MPS), NVIDIA GPU (CUDA) or CPU
+pandas
+matplotlib
+jupyter
+# openTSNE fork of the DREAMS authors (t-SNE and DREAMS baselines)
+openTSNE @ git+https://github.com/berenslab/DREAMS.git@tp
